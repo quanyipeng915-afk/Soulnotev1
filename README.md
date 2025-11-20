@@ -245,4 +245,4 @@ For issues and questions:
 
 ---
 
-Made with ❤️ for emotional well-being
+Made with ❤️ for emotional well-being by polyu students
